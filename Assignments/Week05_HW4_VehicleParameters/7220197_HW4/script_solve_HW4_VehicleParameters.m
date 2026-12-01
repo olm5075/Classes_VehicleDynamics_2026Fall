@@ -35,9 +35,9 @@ close all;
 
 % Set up vehicle parameters. RENAME the file to match the year,
 % manufacturer, make, and trim line following the same format here: same
-% order, no spaces, first letter capitalized and other letters lower-case
+% order, no spaces, first letter capitalized and other lettqers lower-case
 % CHANGE THIS NAME TO MATCH THE VEHICLE
-thisDataFileName = 'vehicleParameters_2013ToyotaPriusFour.mat';
+thisDataFileName = 'vehicleParameters_2013ToyotaRav4Four.mat';
 vehicleParametersFile = fullfile(pwd,'Data',thisDataFileName);
 
 %%%%%%%%%%
