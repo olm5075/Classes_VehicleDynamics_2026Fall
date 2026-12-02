@@ -624,6 +624,7 @@ else
 
 	% Call the function to do the install
 	func_handle_autoInstallRep os(dependencyURLs, dependencySubfolders, (0), (-1));
+	func_handle_autoInstallRepos(dependencyURLs, dependencySubfolders, (0), (-1));
 end
 
 %% Class repos only: create the Submissions and StudentWork folders
